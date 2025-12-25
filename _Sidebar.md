@@ -1,1 +1,1 @@
-# customizable, lightweight jjz raid macro made by overticked written entirely in ahk
+## customizable, lightweight jjz raid macro made by overticked written entirely in ahk
